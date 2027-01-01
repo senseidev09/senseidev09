@@ -10,9 +10,9 @@
 <!--Intro start-->
 
 <p align="left">
-🎓 I AM A Malware Analyst, Cybersecurity Specialist, Reverse engineering, Cybersecurity Consultant
+🎓 I AM A Malware Analyst, Cybersecurity Specialist, Reverse engineering
 
-🎥 PYTHON PENTESTER, PROGRAMMER JAVA
+🎥 DEV, MODDER, ROOT
 
 💻 DEBUGGING TOOLS DEVELOPER WINDOWS, LINUX, ANDROID
 
