@@ -10,7 +10,7 @@
 <!--Intro start-->
 
 <p align="left">
-🎓 I AM A Malware Analyst, Cybersecurity Specialist, Reverse engineering
+🎓 I AM A MALWARE ANALYST, CYBERSECURITY SPECIALIST, REVERSE ENGINEERING 
 
 🎥 DEV, MODDER, ROOT
 
